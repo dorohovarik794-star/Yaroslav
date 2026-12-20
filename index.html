@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+	<meta charset="UTF-8">
+	<title>Кошик товарів</title>
+</head>
+<body>
+	<div class="card" data-id="01">
+		<img class="product-img" src="img/roll/philadelphia.jpg" alt="Філадельфія з лососем">
+		<h4 class="item-title">Філадельфія з лососем</h4>
+		<div data-items-in-box>6 шт.</div>
+		<div class="price__weight">180г.</div>
+		<div class="price__currency">350 грн.</div>
+		<div class="items counter-wrapper">
+			<div class="items__control" data-action="minus">-</div>
+			<div class="items__current" data-counter>1</div>
+			<div class="items__control" data-action="plus">+</div>
+		</div>
+		<button data-cart type="button">+ у кошик</button>
+	</div>
+
+	<div class="cart-wrapper"></div>
+
+	<script src="PR.js"></script>
+	<script src="cart.js"></script>
+</body>
+</html>
